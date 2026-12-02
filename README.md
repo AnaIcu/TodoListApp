@@ -43,7 +43,7 @@ Los archivos principales están en `app/src/main/java/com/example/todolistapp/`:
 
 ### Opción A: instalar el APK en un celular Android
 
-1. Copia el archivo `app-debug.apk` al celular.
+1. Copia el archivo `ToDoList.apk` al celular.
 2. Ábrelo desde el administrador de archivos.
 3. Si Android lo solicita, permite la instalación de aplicaciones de origen desconocido.
 4. Toca **Instalar** y luego **Abrir**.
