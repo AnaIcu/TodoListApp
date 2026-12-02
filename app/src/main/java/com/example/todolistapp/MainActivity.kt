@@ -26,6 +26,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        RepositorioTareas.iniciar(this)
         setContent {
             TodoListAppTheme {
                 var pantalla by remember { mutableStateOf<Pantalla>(Pantalla.Inicio) }
